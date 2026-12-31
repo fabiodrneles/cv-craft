@@ -34,7 +34,7 @@ jobs:
       - name: go vet
         run: go vet ./...
       - name: golangci-lint (inclui gofmt e goimports)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14
 
